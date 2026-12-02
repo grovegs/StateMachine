@@ -1,7 +1,7 @@
 # GroveGames.StateMachine
 
 [![Build Status](https://github.com/grovegs/StateMachine/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/StateMachine/actions/workflows/release.yml)
-[![Tests](https://github.com/grovegs/StateMachine/actions/workflows/tests.yml/badge.svg)](https://github.com/grovegs/StateMachine/actions/workflows/tests.yml)
+[![Checks](https://github.com/grovegs/StateMachine/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/StateMachine/actions/workflows/checks.yml)
 [![NuGet](https://img.shields.io/nuget/v/GroveGames.StateMachine)](https://www.nuget.org/packages/GroveGames.StateMachine)
 [![Latest Release](https://img.shields.io/github/v/release/grovegs/StateMachine)](https://github.com/grovegs/StateMachine/releases/latest)
 
