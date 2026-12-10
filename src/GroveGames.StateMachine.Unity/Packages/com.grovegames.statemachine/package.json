@@ -3,7 +3,7 @@
   "version": "0.2.2",
   "displayName": "GroveGames.StateMachine",
   "description": "Finite state machine with shared states, guarded transitions and per-agent context for .NET and Unity",
-  "unity": "6000.3",
+  "unity": "6000.7",
   "documentationUrl": "https://github.com/grovegs/StateMachine",
   "changelogUrl": "https://github.com/grovegs/StateMachine/releases",
   "licensesUrl": "https://github.com/grovegs/StateMachine/blob/main/LICENSE",
