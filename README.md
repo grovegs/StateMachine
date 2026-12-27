@@ -1,11 +1,11 @@
 # GroveGames.StateMachine
 
+Finite state machine (FSM) in C# for Unity and .NET, with shared states, guarded transitions and a context per agent.
+
 [![Build Status](https://github.com/grovegs/StateMachine/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/StateMachine/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/StateMachine/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/StateMachine/actions/workflows/checks.yml)
 [![NuGet](https://img.shields.io/nuget/v/GroveGames.StateMachine)](https://www.nuget.org/packages/GroveGames.StateMachine)
 [![Latest Release](https://img.shields.io/github/v/release/grovegs/StateMachine)](https://github.com/grovegs/StateMachine/releases/latest)
-
-Finite state machine with shared states, guarded transitions and per-agent context for .NET and Unity
 
 ## Features
 
@@ -49,20 +49,20 @@ machine.Stop();
 ### Installation
 
 1. Install the core package via [NuGetForUnity](https://github.com/GlitchEnzo/NuGetForUnity):
-   - Open Window > NuGet > Manage NuGet Packages
-   - Search for `GroveGames.StateMachine` and install
+    - Open Window > NuGet > Manage NuGet Packages
+    - Search for `GroveGames.StateMachine` and install
 
 2. Add the Unity package via Git URL:
-   - Open Package Manager (Window > Package Manager)
-   - Click "+" > "Add package from git URL"
-   - Enter: `https://github.com/grovegs/StateMachine.git?path=src/GroveGames.StateMachine.Unity/Packages/com.grovegames.statemachine`
+    - Open Package Manager (Window > Package Manager)
+    - Click "+" > "Add package from git URL"
+    - Enter: `https://github.com/grovegs/StateMachine.git?path=src/GroveGames.StateMachine.Unity/Packages/com.grovegames.statemachine`
 
 3. Create a `csc.rsp` file in your `Assets/` directory with the following content to enable C# 10 features:
 
-   ```text
-   -langversion:10
-   -nullable:enable
-   ```
+    ```text
+    -langversion:10
+    -nullable:enable
+    ```
 
 ### Usage
 
