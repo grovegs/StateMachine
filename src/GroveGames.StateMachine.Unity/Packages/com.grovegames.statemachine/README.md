@@ -49,20 +49,20 @@ machine.Stop();
 ### Installation
 
 1. Install the core package via [NuGetForUnity](https://github.com/GlitchEnzo/NuGetForUnity):
-   - Open Window > NuGet > Manage NuGet Packages
-   - Search for `GroveGames.StateMachine` and install
+    - Open Window > NuGet > Manage NuGet Packages
+    - Search for `GroveGames.StateMachine` and install
 
 2. Add the Unity package via Git URL:
-   - Open Package Manager (Window > Package Manager)
-   - Click "+" > "Add package from git URL"
-   - Enter: `https://github.com/grovegs/StateMachine.git?path=src/GroveGames.StateMachine.Unity/Packages/com.grovegames.statemachine`
+    - Open Package Manager (Window > Package Manager)
+    - Click "+" > "Add package from git URL"
+    - Enter: `https://github.com/grovegs/StateMachine.git?path=src/GroveGames.StateMachine.Unity/Packages/com.grovegames.statemachine`
 
 3. Create a `csc.rsp` file in your `Assets/` directory with the following content to enable C# 10 features:
 
-   ```text
-   -langversion:10
-   -nullable:enable
-   ```
+    ```text
+    -langversion:10
+    -nullable:enable
+    ```
 
 ### Usage
 
@@ -80,10 +80,10 @@ All types are in the core namespace, `GroveGames.StateMachine`. The Unity packag
 ### Commands
 
 ```bash
-dotnet build                        # Build all projects
-dotnet format                       # Format code
-dotnet test                         # Run tests
-dotnet pack -c Release              # Create NuGet packages
+dotnet build           # Build all projects
+dotnet format          # Format code
+dotnet test            # Run tests
+dotnet pack -c Release # Create NuGet packages
 ```
 
 ### Requirements
