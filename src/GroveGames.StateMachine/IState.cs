@@ -1,4 +1,4 @@
-﻿namespace GroveGames.StateMachine;
+namespace GroveGames.StateMachine;
 
 public interface IState<in TContext>
 {

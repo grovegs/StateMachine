@@ -80,10 +80,10 @@ All types are in the core namespace, `GroveGames.StateMachine`. The Unity packag
 ### Commands
 
 ```bash
-dotnet build                        # Build all projects
-dotnet format                       # Format code
-dotnet test                         # Run tests
-dotnet pack -c Release              # Create NuGet packages
+dotnet build           # Build all projects
+dotnet format          # Format code
+dotnet test            # Run tests
+dotnet pack -c Release # Create NuGet packages
 ```
 
 ### Requirements
