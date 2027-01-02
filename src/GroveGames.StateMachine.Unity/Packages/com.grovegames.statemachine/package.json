@@ -2,7 +2,7 @@
   "name": "com.grovegames.statemachine",
   "version": "0.3.0",
   "displayName": "GroveGames.StateMachine",
-  "description": "Finite state machine with shared states, guarded transitions and per-agent context for .NET and Unity",
+  "description": "A small state machine for game logic and AI, with guarded transitions and states that every agent shares. C# for Unity and .NET.",
   "unity": "6000.7",
   "documentationUrl": "https://github.com/grovegs/StateMachine",
   "changelogUrl": "https://github.com/grovegs/StateMachine/releases",
