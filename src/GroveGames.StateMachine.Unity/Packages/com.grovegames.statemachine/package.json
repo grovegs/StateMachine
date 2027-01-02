@@ -2,7 +2,7 @@
   "name": "com.grovegames.statemachine",
   "version": "0.3.0",
   "displayName": "GroveGames.StateMachine",
-  "description": "Finite state machine with shared states, guarded transitions and per-agent context for .NET and Unity",
+  "description": "Finite state machine (FSM) in C# for Unity and .NET, with shared states, guarded transitions and a context per agent.",
   "unity": "6000.7",
   "documentationUrl": "https://github.com/grovegs/StateMachine",
   "changelogUrl": "https://github.com/grovegs/StateMachine/releases",
