@@ -26,7 +26,7 @@
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageIcon>Icon.png</PackageIcon>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <Description>Finite state machine (FSM) in C# for Unity and .NET, with shared states, guarded transitions and a context per agent.</Description>
+    <Description>A small state machine for game logic and AI, with guarded transitions and states that every agent shares. C# for Unity and .NET.</Description>
     <PackageTags>state-machine;fsm;finite-state-machine;unity;gamedev</PackageTags>
   </PropertyGroup>
 

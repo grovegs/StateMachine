@@ -1,6 +1,6 @@
 # GroveGames.StateMachine
 
-Finite state machine (FSM) in C# for Unity and .NET, with shared states, guarded transitions and a context per agent.
+A small state machine for game logic and AI, with guarded transitions and states that every agent shares. C# for Unity and .NET.
 
 [![Build Status](https://github.com/grovegs/StateMachine/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/StateMachine/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/StateMachine/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/StateMachine/actions/workflows/checks.yml)
